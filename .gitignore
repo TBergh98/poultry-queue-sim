@@ -102,6 +102,7 @@ cython_debug/
 
 # Data outputs
 data/simulated_log.csv
+data.zip
 /.github
 /.venv
 /input
